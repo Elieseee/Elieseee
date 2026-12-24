@@ -10,9 +10,10 @@ I design and ship production-ready software from first principles: clean archite
 
 | Project | Stack | Description |
 |---|---|---|
-| **[repolens](https://github.com/Elieseee/repolens)** | `Python 3.10+` `AST` `SARIF 2.1.0` `CI/CD` | Zero-dependency hybrid static analysis and multi-LLM codebase intelligence CLI with complexity hotspots, redacted secret scanning, health scoring, and Mermaid architecture graphs. |
+| **[repolens](https://github.com/Elieseee/repolens)** | `Python 3.10+` `AST` `SARIF 2.1.0` `CI/CD` | Zero-dependency hybrid static analysis & multi-LLM codebase intelligence CLI (`.repolens.toml`, PR `diff`, redacted secret scanning, interactive HTML dashboard, `100/100 A+`). [**Live Report**](https://elieseee.github.io/repolens/) |
 | **[pulsegrid](https://github.com/Elieseee/pulsegrid)** | `TypeScript` `React 19` `Vite` `Canvas` | Interactive distributed systems simulator with **Circuit Breakers**, **Retry Storms**, **HPA auto-scaling**, live `p50/p95/p99` telemetry, chaos engineering, URL sharing, and Mermaid/JSON export. [**Live Demo**](https://elieseee.github.io/pulsegrid/) |
 | **[void-drift](https://github.com/Elieseee/void-drift)** | `TypeScript` `Canvas 2D` `Web Audio` `Vitest` | 60 FPS tactical orbital roguelite with a decoupled deterministic simulation engine, procedural Web Audio SFX, 5 enemy archetypes, boss fights, and upgrade drafts. [**Play Live**](https://elieseee.github.io/void-drift/) |
+| **[envvault](https://github.com/Elieseee/envvault)** | `TypeScript` `Node.js` `AES-256-GCM` `CLI` | Zero-dependency CLI & library for `AES-256-GCM` encrypted `.env.vault` files (`scrypt` KDF), strict `.env.schema` validation, drift detection, security doctor, and zero-disk runtime injection. |
 
 ---
 
