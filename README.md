@@ -11,7 +11,7 @@ I design and ship production-ready software from first principles: clean archite
 | Project | Stack | Description |
 |---|---|---|
 | **[repolens](https://github.com/Elieseee/repolens)** | `Python 3.10+` `AST` `SARIF 2.1.0` `CI/CD` | Zero-dependency hybrid static analysis and multi-LLM codebase intelligence CLI with complexity hotspots, redacted secret scanning, health scoring, and Mermaid architecture graphs. |
-| **[pulsegrid](https://github.com/Elieseee/pulsegrid)** | `TypeScript` `React 19` `Vite` `Canvas` | Interactive distributed systems and API traffic simulator with live `p50/p95/p99` latency telemetry, chaos engineering faults, and Mermaid/JSON export. [**Live Demo**](https://elieseee.github.io/pulsegrid/) |
+| **[pulsegrid](https://github.com/Elieseee/pulsegrid)** | `TypeScript` `React 19` `Vite` `Canvas` | Interactive distributed systems simulator with **Circuit Breakers**, **Retry Storms**, **HPA auto-scaling**, live `p50/p95/p99` telemetry, chaos engineering, URL sharing, and Mermaid/JSON export. [**Live Demo**](https://elieseee.github.io/pulsegrid/) |
 
 ---
 
