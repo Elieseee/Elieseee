@@ -12,6 +12,7 @@ I design and ship production-ready software from first principles: clean archite
 |---|---|---|
 | **[repolens](https://github.com/Elieseee/repolens)** | `Python 3.10+` `AST` `SARIF 2.1.0` `CI/CD` | Zero-dependency hybrid static analysis and multi-LLM codebase intelligence CLI with complexity hotspots, redacted secret scanning, health scoring, and Mermaid architecture graphs. |
 | **[pulsegrid](https://github.com/Elieseee/pulsegrid)** | `TypeScript` `React 19` `Vite` `Canvas` | Interactive distributed systems simulator with **Circuit Breakers**, **Retry Storms**, **HPA auto-scaling**, live `p50/p95/p99` telemetry, chaos engineering, URL sharing, and Mermaid/JSON export. [**Live Demo**](https://elieseee.github.io/pulsegrid/) |
+| **[void-drift](https://github.com/Elieseee/void-drift)** | `TypeScript` `Canvas 2D` `Web Audio` `Vitest` | 60 FPS tactical orbital roguelite with a decoupled deterministic simulation engine, procedural Web Audio SFX, 5 enemy archetypes, boss fights, and upgrade drafts. [**Play Live**](https://elieseee.github.io/void-drift/) |
 
 ---
 
